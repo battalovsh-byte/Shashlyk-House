@@ -1,1 +1,5 @@
-# Shashlyk-House
+# Макет сайта «Шашлык House»
+
+Посмотреть: https://battalovsh-byte.github.io/Shashlyk-House/
+
+Это макет для показа владельцу, а не официальный сайт кафе. Заявки с него в кафе не уходят.
